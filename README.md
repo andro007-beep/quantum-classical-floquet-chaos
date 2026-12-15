@@ -1,4 +1,4 @@
-Quantum–Classical Correspondence, Floquet Dynamics and Hamiltonian Chaos
+*Quantum–Classical Correspondence, Floquet Dynamics and Hamiltonian Chaos*
 
 Author: Andro J. Romero C.
 Language: Python
